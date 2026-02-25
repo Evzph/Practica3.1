@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>102 Etiquetas HTML</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+    </style>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<h1>102 Etiquetas HTML</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>No.</th>
+            <th>Nombre de la Etiqueta</th>
+            <th>Descripción</th>
+            <th>Ejemplo de Uso</th>
+            <th>Elemento Adicional</th>
+        </tr>
+    </thead>
+    <tbody>
+        
+            <tr>
+                <td>1</td>
+                <td>&lt;a&gt;</td>
+                <td>Define un hipervínculo. Se utiliza para enlazar una página a otra o un recurso.</td>
+                <td>&lt;a href="https://www.example.com"&gt;Visita Ejemplo&lt;/a&gt;</td>
+                <td>Se puede agregar el atributo target="_blank" para abrir el enlace en una nueva pestaña.</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>&lt;p&gt;</td>
+                <td>Define un párrafo. Utilizado para contener bloques de texto.</td>
+                <td>&lt;p&gt;Este es un párrafo de ejemplo.&lt;/p&gt;</td>
+                <td>Los párrafos pueden tener un margen o espaciado ajustado a través de CSS.</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>&lt;div&gt;</td>
+                <td>Define una sección genérica de un documento. Se utiliza para agrupar elementos.</td>
+                <td>&lt;div&gt;Contenido dentro de un div&lt;/div&gt;</td>
+                <td>Es comúnmente utilizado para aplicar estilos CSS o manipulación con JavaScript.</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>&lt;img&gt;</td>
+                <td>Define una imagen. Se utiliza para mostrar imágenes en la página web.</td>
+                <td>&lt;img src="imagen.jpg" alt="Descripción de la imagen"&gt;</td>
+                <td>El atributo alt es importante para la accesibilidad, describiendo la imagen.</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>&lt;h1&gt; a &lt;h6&gt;</td>
+                <td>Define encabezados de diferentes niveles, desde el más importante (h1) hasta el menos (h6).</td>
+                <td>&lt;h1&gt;Encabezado Principal&lt;/h1&gt;</td>
+                <td>Los encabezados se usan para organizar la estructura jerárquica del contenido.</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>&lt;ul&gt;</td>
+                <td>Define una lista no ordenada. Se utiliza para agrupar elementos de lista sin numeración.</td>
+                <td>&lt;ul&gt;&lt;li&gt;Elemento 1&lt;/li&gt;&lt;li&gt;Elemento 2&lt;/li&gt;&lt;/ul&gt;</td>
+                <td>Es común usarlo con listas de navegación.</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>&lt;ol&gt;</td>
+                <td>Define una lista ordenada. Se utiliza para agrupar elementos de lista con numeración.</td>
+                <td>&lt;ol&gt;&lt;li&gt;Primer item&lt;/li&gt;&lt;li&gt;Segundo item&lt;/li&gt;&lt;/ol&gt;</td>
+                <td>Se puede personalizar la numeración con CSS.</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>&lt;li&gt;</td>
+                <td>Define un elemento dentro de una lista, ya sea ordenada o no.</td>
+                <td>&lt;li&gt;Elemento de lista&lt;/li&gt;</td>
+                <td>Debe ser usado dentro de etiquetas &lt;ul&gt; o &lt;ol&gt;.</td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td>&lt;span&gt;</td>
+                <td>Define una sección en línea en el documento, utilizada principalmente para estilizar partes de texto.</td>
+                <td>&lt;span style="color:red"&gt;Texto en rojo&lt;/span&gt;</td>
+                <td>Se usa comúnmente para aplicar estilos específicos a fragmentos pequeños de texto.</td>
+            </tr>
+            <tr>
+                <td>10</td>
+                <td>&lt;br&gt;</td>
+                <td>Define un salto de línea, similar a presionar la tecla "Enter".</td>
+                <td>&lt;p&gt;Este es un párrafo con&lt;br&gt;salto de línea&lt;/p&gt;</td>
+                <td>Se utiliza dentro de un párrafo o cualquier otro elemento de texto.</td>
+            </tr>
+
+            
+            <tr>
+                <td>11</td>
+                <td>&lt;hgroup&gt;</td>
+                <td>Define un grupo de encabezados, utilizado para agrupar múltiples encabezados.</td>
+                <td>&lt;hgroup&gt;&lt;h1&gt;Título principal&lt;/h1&gt;&lt;h2&gt;Subtítulo&lt;/h2&gt;&lt;/hgroup&gt;</td>
+                <td>Se recomienda usar en documentos con varios encabezados relacionados.</td>
+            </tr>
+            <tr>
+                <td>12</td>
+                <td>&lt;footer&gt;</td>
+                <td>Define un pie de página para el contenido de un documento o sección.</td>
+                <td>&lt;footer&gt;© 2025 Todos los derechos reservados.&lt;/footer&gt;</td>
+                <td>Se usa comúnmente para incluir información de contacto, derechos de autor, etc.</td>
+            </tr>
+            <tr>
+                <td>13</td>
+                <td>&lt;header&gt;</td>
+                <td>Define un encabezado para el contenido de un documento o sección.</td>
+                <td>&lt;header&gt;&lt;h1&gt;Bienvenido a nuestro sitio&lt;/h1&gt;&lt;/header&gt;</td>
+                <td>Puede contener un logo, menú de navegación, o cualquier otra información de encabezado.</td>
+            </tr>
+            <tr>
+                <td>14</td>
+                <td>&lt;article&gt;</td>
+                <td>Define un artículo independiente y autónomo dentro de un documento.</td>
+                <td>&lt;article&gt;&lt;h2&gt;Título del artículo&lt;/h2&gt;&lt;p&gt;Contenido del artículo.&lt;/p&gt;&lt;/article&gt;</td>
+                <td>Se utiliza para contenido que puede ser distribuido o reutilizado de manera independiente.</td>
+            </tr>
+            <tr>
+                <td>15</td>
+                <td>&lt;section&gt;</td>
+                <td>Define una sección de contenido dentro de un documento.</td>
+                <td>&lt;section&gt;&lt;h2&gt;Título de la sección&lt;/h2&gt;&lt;p&gt;Contenido de la sección&lt;/p&gt;&lt;/section&gt;</td>
+                <td>Es útil para agrupar contenido relacionado bajo un mismo título o tema.</td>
+            </tr>
+            <tr>
+                <td>16</td>
+                <td>&lt;nav&gt;</td>
+                <td>Define un conjunto de enlaces de navegación.</td>
+                <td>&lt;nav&gt;&lt;a href="#home"&gt;Inicio&lt;/a&gt;&lt;a href="#about"&gt;Acerca de&lt;/a&gt;&lt;/nav&gt;</td>
+                <td>Generalmente se utiliza para organizar menús de navegación.</td>
+            </tr>
+            <tr>
+                <td>17</td>
+                <td>&lt;aside&gt;</td>
+                <td>Define contenido aparte del contenido principal, como una barra lateral.</td>
+                <td>&lt;aside&gt;&lt;p&gt;Este es un contenido adicional&lt;/p&gt;&lt;/aside&gt;</td>
+                <td>Se usa para mostrar información relacionada pero no esencial al contenido principal.</td>
+            </tr>
+            <tr>
+                <td>18</td>
+                <td>&lt;mark&gt;</td>
+                <td>Define texto marcado, que generalmente indica texto destacado o resaltado.</td>
+                <td>&lt;p&gt;Este es un &lt;mark&gt;texto resaltado&lt;/mark&gt; en un párrafo.&lt;/p&gt;</td>
+                <td>Es útil para resaltar palabras clave o frases importantes dentro de un texto.</td>
+            </tr>
+            <tr>
+                <td>19</td>
+                <td>&lt;code&gt;</td>
+                <td>Define un fragmento de código fuente en el documento.</td>
+                <td>&lt;code&gt;console.log("Hola Mundo");&lt;/code&gt;</td>
+                <td>El texto dentro de &lt;code&gt; se muestra con una fuente monoespaciada.</td>
+            </tr>
+            <tr>
+                <td>20</td>
+                <td>&lt;pre&gt;</td>
+                <td>Define texto preformateado. Se utiliza para mostrar texto con espacios y saltos de línea preservados.</td>
+                <td>&lt;pre&gt;Esto es un texto preformateado
+                con saltos de línea
+                y espacios.&lt;/pre&gt;</td>
+                <td>Ideal para mostrar bloques de código o cualquier texto con formato específico.</td>
+            </tr>
+
+            <tr>
+                <td>21</td>
+                <td>&lt;blockquote&gt;</td>
+                <td>Define una cita o extracto de otro documento.</td>
+                <td>&lt;blockquote&gt;Esta es una cita importante.&lt;/blockquote&gt;</td>
+                <td>Se utiliza comúnmente para mostrar citas de autores o fuentes externas.</td>
+            </tr>
+            <tr>
+                <td>22</td>
+                <td>&lt;q&gt;</td>
+                <td>Define una cita en línea. Se utiliza para textos citados dentro de una línea de texto.</td>
+                <td>&lt;p&gt;El dijo: &lt;q&gt;Este es un ejemplo de cita.&lt;/q&gt;&lt;/p&gt;</td>
+                <td>El texto dentro de la etiqueta &lt;q&gt; se muestra entre comillas de forma automática.</td>
+            </tr>
+            <tr>
+                <td>23</td>
+                <td>&lt;cite&gt;</td>
+                <td>Define la fuente de una cita.</td>
+                <td>&lt;cite&gt;Autor de la cita&lt;/cite&gt;</td>
+                <td>Se usa comúnmente junto con &lt;q&gt; o &lt;blockquote&gt; para referenciar la fuente.</td>
+            </tr>
+            <tr>
+                <td>24</td>
+                <td>&lt;abbr&gt;</td>
+                <td>Define una abreviatura o acrónimo. Se usa para mostrar una versión corta de una palabra o frase.</td>
+                <td>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</td>
+                <td>El atributo title muestra el significado completo cuando se pasa el ratón sobre la abreviatura.</td>
+            </tr>
+            <tr>
+                <td>25</td>
+                <td>&lt;address&gt;</td>
+                <td>Define una dirección de contacto, como la dirección de una persona o empresa.</td>
+                <td>&lt;address&gt;Correo: contacto@example.com&lt;/address&gt;</td>
+                <td>Puede contener información de contacto como teléfono o dirección física.</td>
+            </tr>
+            <tr>
+                <td>26</td>
+                <td>&lt;dfn&gt;</td>
+                <td>Define una definición de un término o concepto.</td>
+                <td>&lt;dfn&gt;HTML&lt;/dfn&gt; es un lenguaje de marcado utilizado para crear páginas web.</td>
+                <td>Se utiliza para marcar el término que está siendo definido.</td>
+            </tr>
+            <tr>
+                <td>27</td>
+                <td>&lt;del&gt;</td>
+                <td>Define un texto eliminado o tachado.</td>
+                <td>&lt;del&gt;Este es un texto eliminado.&lt;/del&gt;</td>
+                <td>El texto dentro de &lt;del&gt; generalmente se muestra tachado.</td>
+            </tr>
+            <tr>
+                <td>28</td>
+                <td>&lt;ins&gt;</td>
+                <td>Define un texto insertado, generalmente mostrado con un subrayado.</td>
+                <td>&lt;ins&gt;Este es un texto insertado.&lt;/ins&gt;</td>
+                <td>El texto dentro de &lt;ins&gt; se muestra generalmente subrayado.</td>
+            </tr>
+            <tr>
+                <td>29</td>
+                <td>&lt;sub&gt;</td>
+                <td>Define texto en subíndice.</td>
+                <td>&lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;O&lt;/p&gt;</td>
+                <td>Se utiliza comúnmente en fórmulas químicas o matemáticas.</td>
+            </tr>
+            <tr>
+                <td>30</td>
+                <td>&lt;sup&gt;</td>
+                <td>Define texto en superíndice.</td>
+                <td>&lt;p&gt;x&lt;sup&gt;2&lt;/sup&gt;&lt;/p&gt;</td>
+                <td>Se utiliza comúnmente en exponentes o notación matemática.</td>
+            </tr>
+            <tr>
+                <td>31</td>
+                <td>&lt;time&gt;</td>
+                <td>Define una fecha o una hora.</td>
+                <td>&lt;time datetime="2025-02-11"&gt;11 de febrero de 2025&lt;/time&gt;</td>
+                <td>El atributo datetime proporciona la fecha y hora en un formato estándar.</td>
+            </tr>
+            <tr>
+                <td>32</td>
+                <td>&lt;mark&gt;</td>
+                <td>Define texto marcado, generalmente utilizado para resaltar algo en el texto.</td>
+                <td>&lt;p&gt;Este es un &lt;mark&gt;texto resaltado&lt;/mark&gt; en un párrafo.&lt;/p&gt;</td>
+                <td>Es útil para resaltar palabras clave o frases importantes dentro de un texto.</td>
+            </tr>
+            <tr>
+                <td>33</td>
+                <td>&lt;progress&gt;</td>
+                <td>Define una barra de progreso, utilizada para mostrar el progreso de una tarea.</td>
+                <td>&lt;progress value="50" max="100"&gt;50%&lt;/progress&gt;</td>
+                <td>El atributo value indica el valor actual del progreso, mientras que max define el valor máximo.</td>
+            </tr>
+            <tr>
+                <td>34</td>
+                <td>&lt;meter&gt;</td>
+                <td>Define un medidor de valores dentro de un rango.</td>
+                <td>&lt;meter value="0.6" min="0" max="1"&gt;60%&lt;/meter&gt;</td>
+                <td>Se utiliza comúnmente para mostrar valores como la capacidad de almacenamiento o progreso.</td>
+            </tr>
+            <tr>
+                <td>35</td>
+                <td>&lt;fieldset&gt;</td>
+                <td>Define un conjunto de elementos dentro de un formulario, generalmente con un borde.</td>
+                <td>&lt;fieldset&gt;&lt;legend&gt;Datos del usuario&lt;/legend&gt;&lt;/fieldset&gt;</td>
+                <td>Se utiliza para agrupar elementos relacionados dentro de un formulario.</td>
+            </tr>
+            <tr>
+                <td>36</td>
+                <td>&lt;legend&gt;</td>
+                <td>Define una leyenda o título para un conjunto de elementos dentro de un &lt;fieldset&gt;.</td>
+                <td>&lt;fieldset&gt;&lt;legend&gt;Datos de contacto&lt;/legend&gt;&lt;/fieldset&gt;</td>
+                <td>El texto dentro de &lt;legend&gt; aparece generalmente encima del &lt;fieldset&gt;.</td>
+            </tr>
+            <tr>
+                <td>37</td>
+                <td>&lt;form&gt;</td>
+                <td>Define un formulario interactivo para la entrada de datos del usuario.</td>
+                <td>&lt;form action="/submit" method="post"&gt;&lt;input type="text"&gt;&lt;/form&gt;</td>
+                <td>Se puede usar el atributo action para especificar el destino de los datos del formulario.</td>
+            </tr>
+            <tr>
+                <td>38</td>
+                <td>&lt;input&gt;</td>
+                <td>Define un control interactivo de entrada de datos, como un cuadro de texto o un botón.</td>
+                <td>&lt;input type="text"&gt;</td>
+                <td>El atributo type define el tipo de control (por ejemplo, "text", "password", "submit").</td>
+            </tr>
+            <tr>
+                <td>39</td>
+                <td>&lt;button&gt;</td>
+                <td>Define un botón que puede ser pulsado para realizar una acción.</td>
+                <td>&lt;button type="submit"&gt;Enviar&lt;/button&gt;</td>
+                <td>El atributo type puede ser "submit", "reset" o "button", dependiendo de la acción.</td>
+            </tr>
+            <tr>
+                <td>40</td>
+                <td>&lt;select&gt;</td>
+                <td>Define una lista desplegable de opciones.</td>
+                <td>&lt;select&gt;&lt;option&gt;Opción 1&lt;/option&gt;&lt;option&gt;Opción 2&lt;/option&gt;&lt;/select&gt;</td>
+                <td>El atributo &lt;option&gt; define las opciones dentro del select.</td>
+            </tr>
+            <tr>
+                <td>41</td>
+                <td>&lt;option&gt;</td>
+                <td>Define una opción dentro de un elemento &lt;select&gt;.</td>
+                <td>&lt;option value="1"&gt;Opción 1&lt;/option&gt;</td>
+                <td>El atributo value especifica el valor que se enviará cuando se seleccione la opción.</td>
+            </tr>
+                    
+            <tr>
+                <td>42</td>
+                <td>&lt;textarea&gt;</td>
+                <td>Define un área de texto multilinea, utilizada para que el usuario ingrese varios párrafos.</td>
+                <td>&lt;textarea rows="4" cols="50"&gt;Texto aquí&lt;/textarea&gt;</td>
+                <td>Los atributos rows y cols definen el tamaño del área de texto en términos de filas y columnas.</td>
+            </tr>
+            <tr>
+                <td>43</td>
+                <td>&lt;label&gt;</td>
+                <td>Define una etiqueta para un control de formulario (por ejemplo, un cuadro de texto).</td>
+                <td>&lt;label for="nombre"&gt;Nombre:&lt;/label&gt;&lt;input type="text" id="nombre"&gt;</td>
+                <td>El atributo "for" vincula la etiqueta con un control de formulario mediante el id del control.</td>
+            </tr>
+            <tr>
+                <td>44</td>
+                <td>&lt;optgroup&gt;</td>
+                <td>Define un grupo de opciones dentro de un elemento &lt;select&gt;.</td>
+                <td>&lt;select&gt;&lt;optgroup label="Frutas"&gt;&lt;option&gt;Manzana&lt;/option&gt;&lt;option&gt;Pera&lt;/option&gt;&lt;/optgroup&gt;&lt;/select&gt;</td>
+                <td>Es útil para organizar las opciones dentro de un &lt;select&gt; en categorías.</td>
+            </tr>
+            <tr>
+                <td>45</td>
+                <td>&lt;fieldset&gt;</td>
+                <td>Define un grupo de elementos dentro de un formulario, usualmente con un borde alrededor.</td>
+                <td>&lt;fieldset&gt;&lt;legend&gt;Información personal&lt;/legend&gt;&lt;/fieldset&gt;</td>
+                <td>Se usa para agrupar y organizar de manera lógica los elementos de un formulario.</td>
+            </tr>
+            <tr>
+                <td>46</td>
+                <td>&lt;legend&gt;</td>
+                <td>Define un título para el contenido dentro de un &lt;fieldset&gt;.</td>
+                <td>&lt;fieldset&gt;&lt;legend&gt;Datos de contacto&lt;/legend&gt;&lt;/fieldset&gt;</td>
+                <td>El título aparece generalmente en la parte superior de un &lt;fieldset&gt;.</td>
+            </tr>
+            <tr>
+                <td>47</td>
+                <td>&lt;datalist&gt;</td>
+                <td>Define un conjunto de opciones predefinidas para un control de entrada.</td>
+                <td>&lt;input list="colores"&gt;&lt;datalist id="colores"&gt;&lt;option value="Rojo"&gt;&lt;option value="Verde"&gt;&lt;/datalist&gt;</td>
+                <td>Proporciona sugerencias al usuario para que las seleccione mientras escribe en el campo de entrada.</td>
+            </tr>
+            <tr>
+                <td>48</td>
+                <td>&lt;output&gt;</td>
+                <td>Define el resultado de una operación realizada con un formulario.</td>
+                <td>&lt;output&gt;Resultado: 50&lt;/output&gt;</td>
+                <td>Se utiliza junto con scripts para mostrar resultados de operaciones de entrada.</td>
+            </tr>
+            <tr>
+                <td>49</td>
+                <td>&lt;iframe&gt;</td>
+                <td>Define un marco en línea, utilizado para incrustar contenido de otro documento dentro de la página actual.</td>
+                <td>&lt;iframe src="https://www.example.com"&gt;&lt;/iframe&gt;</td>
+                <td>Es comúnmente utilizado para incrustar otros sitios web, videos o mapas dentro de una página.</td>
+            </tr>
+            <tr>
+                <td>50</td>
+                <td>&lt;object&gt;</td>
+                <td>Define un objeto externo que se puede incrustar, como un archivo multimedia o un applet.</td>
+                <td>&lt;object data="video.mp4"&gt;&lt;/object&gt;</td>
+                <td>El atributo "data" especifica la URL del objeto a incrustar.</td>
+            </tr>
+            <tr>
+                <td>51</td>
+                <td>&lt;embed&gt;</td>
+                <td>Define un objeto embebido dentro de la página, generalmente utilizado para insertar contenido multimedia.</td>
+                <td>&lt;embed src="audio.mp3" type="audio/mp3"&gt;</td>
+                <td>El atributo "type" especifica el tipo de contenido que se está incrustando.</td>
+            </tr>
+            <tr>
+                <td>52</td>
+                <td>&lt;param&gt;</td>
+                <td>Define un parámetro para un objeto embebido o un plugin.</td>
+                <td>&lt;object data="video.mp4"&gt;&lt;param name="autoplay" value="true"&gt;&lt;/object&gt;</td>
+                <td>Es comúnmente usado dentro de la etiqueta &lt;object&gt; para pasar parámetros específicos al objeto.</td>
+            </tr>
+            <tr>
+                <td>53</td>
+                <td>&lt;canvas&gt;</td>
+                <td>Define un área en blanco en la cual se pueden dibujar gráficos mediante JavaScript.</td>
+                <td>&lt;canvas id="myCanvas" width="200" height="100"&gt;&lt;/canvas&gt;</td>
+                <td>Se utiliza para gráficos, animaciones, juegos y otras representaciones visuales dinámicas.</td>
+            </tr>
+            <tr>
+                <td>54</td>
+                <td>&lt;svg&gt;</td>
+                <td>Define gráficos vectoriales en línea, utilizados para gráficos, íconos y diagramas en HTML.</td>
+                <td>&lt;svg width="100" height="100"&gt;&lt;circle cx="50" cy="50" r="40" stroke="black" stroke-width="3" fill="red"&gt;&lt;/svg&gt;</td>
+                <td>El contenido dentro de &lt;svg&gt; es completamente escalable sin pérdida de calidad.</td>
+            </tr>
+            <tr>
+                <td>55</td>
+                <td>&lt;math&gt;</td>
+                <td>Define contenido matemático, utilizado para mostrar ecuaciones matemáticas en una página web.</td>
+                <td>&lt;math&gt;&lt;msup&gt;&lt;mi&gt;2&lt;/mi&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/msup&gt;&lt;/math&gt;</td>
+                <td>Permite mostrar contenido matemático utilizando el estándar MathML.</td>
+            </tr>
+            <tr>
+                <td>56</td>
+                <td>&lt;noscript&gt;</td>
+                <td>Define contenido alternativo que se muestra cuando JavaScript no está disponible o está deshabilitado.</td>
+                <td>&lt;noscript&gt;JavaScript no está habilitado en tu navegador.&lt;/noscript&gt;</td>
+                <td>Es útil para ofrecer una experiencia alternativa o mensajes a los usuarios sin JavaScript.</td>
+            </tr>
+            <tr>
+                <td>57</td>
+                <td>&lt;wbr&gt;</td>
+                <td>Define un punto de corte de palabra opcional, útil cuando se necesita dividir una palabra en varias líneas.</td>
+                <td>&lt;p&gt;Supercalifragilistic&lt;wbr&gt;expialidocious&lt;/p&gt;</td>
+                <td>El navegador puede decidir cortar la palabra en el punto de &lt;wbr&gt; si es necesario.</td>
+            </tr>
+            <tr>
+                <td>58</td>
+                <td>&lt;span&gt;</td>
+                <td>Define una sección en línea en el documento, utilizada principalmente para estilizar partes de texto o elementos.</td>
+                <td>&lt;span style="color:blue"&gt;Texto en azul&lt;/span&gt;</td>
+                <td>El &lt;span&gt; no afecta la estructura del contenido, solo se usa para aplicar estilos en línea.</td>
+            </tr>
+            <tr>
+                <td>59</td>
+                <td>&lt;strong&gt;</td>
+                <td>Define texto con énfasis fuerte, generalmente mostrado en negrita.</td>
+                <td>&lt;strong&gt;Este texto es importante.&lt;/strong&gt;</td>
+                <td>El &lt;strong&gt; indica que el contenido tiene un énfasis especial o importante.</td>
+            </tr>
+            <tr>
+                <td>60</td>
+                <td>&lt;em&gt;</td>
+                <td>Define texto con énfasis, generalmente mostrado en cursiva.</td>
+                <td>&lt;em&gt;Este texto tiene énfasis&lt;/em&gt;</td>
+                <td>El &lt;em&gt; indica que el contenido debe ser enfatizado en el contexto.</td>
+            </tr>
+
+                
+            <tr>
+                <td>61</td>
+                <td>&lt;small&gt;</td>
+                <td>Define texto en un tamaño más pequeño que el texto normal.</td>
+                <td>&lt;small&gt;Este texto es más pequeño.&lt;/small&gt;</td>
+                <td>Se utiliza para mostrar notas de pie, advertencias o aclaraciones.</td>
+            </tr>
+            <tr>
+                <td>62</td>
+                <td>&lt;del&gt;</td>
+                <td>Define texto que ha sido eliminado o que ya no es válido.</td>
+                <td>&lt;del&gt;Este texto ha sido eliminado.&lt;/del&gt;</td>
+                <td>El texto dentro de la etiqueta &lt;del&gt; generalmente se muestra tachado.</td>
+            </tr>
+            <tr>
+                <td>63</td>
+                <td>&lt;ins&gt;</td>
+                <td>Define texto insertado o agregado recientemente, generalmente subrayado.</td>
+                <td>&lt;ins&gt;Este texto ha sido insertado.&lt;/ins&gt;</td>
+                <td>El texto dentro de la etiqueta &lt;ins&gt; generalmente se muestra subrayado.</td>
+            </tr>
+            <tr>
+                <td>64</td>
+                <td>&lt;mark&gt;</td>
+                <td>Define texto resaltado, usado comúnmente para resaltar fragmentos importantes o relevantes.</td>
+                <td>&lt;mark&gt;Texto resaltado&lt;/mark&gt;</td>
+                <td>Es útil para marcar palabras clave o resaltar cambios dentro de un contenido.</td>
+            </tr>
+            <tr>
+                <td>65</td>
+                <td>&lt;code&gt;</td>
+                <td>Define un fragmento de código informático.</td>
+                <td>&lt;code&gt;console.log("Hola Mundo")&lt;/code&gt;</td>
+                <td>Se usa principalmente para mostrar fragmentos de código o comandos de programación.</td>
+            </tr>
+            <tr>
+                <td>66</td>
+                <td>&lt;pre&gt;</td>
+                <td>Define texto preformateado, conservando espacios y saltos de línea tal como están en el código fuente.</td>
+                <td>&lt;pre&gt;Este es un texto preformateado&lt;/pre&gt;</td>
+                <td>Los saltos de línea y los espacios en blanco dentro de &lt;pre&gt; se mantienen intactos.</td>
+            </tr>
+            <tr>
+                <td>67</td>
+                <td>&lt;kbd&gt;</td>
+                <td>Define texto que representa la entrada del usuario desde el teclado.</td>
+                <td>&lt;kbd&gt;Ctrl + C&lt;/kbd&gt;</td>
+                <td>Se utiliza comúnmente para mostrar atajos de teclado.</td>
+            </tr>
+            <tr>
+                <td>68</td>
+                <td>&lt;samp&gt;</td>
+                <td>Define una muestra de salida de un programa, como la respuesta de un sistema.</td>
+                <td>&lt;samp&gt;Error 404: Página no encontrada&lt;/samp&gt;</td>
+                <td>El contenido dentro de &lt;samp&gt; se muestra con un estilo de texto especial.</td>
+            </tr>
+            <tr>
+                <td>69</td>
+                <td>&lt;var&gt;</td>
+                <td>Define una variable en un programa o fórmula.</td>
+                <td>&lt;var&gt;x&lt;/var&gt; + &lt;var&gt;y&lt;/var&gt; = &lt;var&gt;z&lt;/var&gt;</td>
+                <td>Se utiliza para representar variables matemáticas o de programación.</td>
+            </tr>
+            <tr>
+                <td>70</td>
+                <td>&lt;bdo&gt;</td>
+                <td>Define la dirección del texto, lo que permite escribir texto de derecha a izquierda (o viceversa).</td>
+                <td>&lt;bdo dir="rtl"&gt;Texto de derecha a izquierda&lt;/bdo&gt;</td>
+                <td>El atributo "dir" define la dirección del texto (normalmente "ltr" o "rtl").</td>
+            </tr>
+            <tr>
+                <td>71</td>
+                <td>&lt;br&gt;</td>
+                <td>Inserta un salto de línea.</td>
+                <td>&lt;p&gt;Este es un párrafo&lt;br&gt;con un salto de línea.&lt;/p&gt;</td>
+                <td>Se usa para separar líneas dentro de un párrafo o texto sin crear un nuevo bloque.</td>
+            </tr>
+            <tr>
+                <td>72</td>
+                <td>&lt;hr&gt;</td>
+                <td>Inserta una línea horizontal, utilizada para separar contenido visualmente.</td>
+                <td>&lt;hr&gt;</td>
+                <td>Comúnmente se usa para dividir secciones de contenido de manera visual.</td>
+            </tr>
+            <tr>
+                <td>73</td>
+                <td>&lt;wbr&gt;</td>
+                <td>Define un punto de corte de palabra opcional, útil para especificar posibles lugares donde una palabra puede ser dividida en líneas.</td>
+                <td>&lt;p&gt;Supercalifragilistic&lt;wbr&gt;expialidocious&lt;/p&gt;</td>
+                <td>El navegador decide si debe cortar la palabra en ese punto si es necesario para el ajuste de línea.</td>
+            </tr>
+            <tr>
+                <td>74</td>
+                <td>&lt;b&gt;</td>
+                <td>Define texto en negrita, utilizado para resaltar palabras o frases.</td>
+                <td>&lt;b&gt;Texto en negrita&lt;/b&gt;</td>
+                <td>Se utiliza principalmente para enfatizar palabras clave o importantes en un documento.</td>
+            </tr>
+            <tr>
+                <td>75</td>
+                <td>&lt;i&gt;</td>
+                <td>Define texto en cursiva, usado para enfatizar o marcar títulos de obras o términos técnicos.</td>
+                <td>&lt;i&gt;Texto en cursiva&lt;/i&gt;</td>
+                <td>Se usa comúnmente para enfatizar una parte del texto o para mostrar nombres de libros, películas, etc.</td>
+            </tr>
+            <tr>
+                <td>76</td>
+                <td>&lt;u&gt;</td>
+                <td>Define texto subrayado.</td>
+                <td>&lt;u&gt;Texto subrayado&lt;/u&gt;</td>
+                <td>El texto dentro de &lt;u&gt; se subraya automáticamente.</td>
+            </tr>
+            <tr>
+                <td>77</td>
+                <td>&lt;s&gt;</td>
+                <td>Define texto tachado, utilizado para mostrar información que ya no es relevante o válida.</td>
+                <td>&lt;s&gt;Este texto está tachado&lt;/s&gt;</td>
+                <td>El texto dentro de &lt;s&gt; se muestra generalmente con una línea cruzada sobre él.</td>
+            </tr>
+            <tr>
+                <td>78</td>
+                <td>&lt;strong&gt;</td>
+                <td>Define un texto con un énfasis fuerte, generalmente mostrado en negrita.</td>
+                <td>&lt;strong&gt;Este texto es importante&lt;/strong&gt;</td>
+                <td>El &lt;strong&gt; indica que el contenido tiene un significado especial y debe ser destacado.</td>
+            </tr>
+            <tr>
+                <td>79</td>
+                <td>&lt;em&gt;</td>
+                <td>Define un texto con énfasis, generalmente mostrado en cursiva.</td>
+                <td>&lt;em&gt;Este texto tiene énfasis&lt;/em&gt;</td>
+                <td>El &lt;em&gt; se usa para enfatizar ciertas palabras o frases en un texto.</td>
+            </tr>
+            <tr>
+                <td>80</td>
+                <td>&lt;small&gt;</td>
+                <td>Define texto más pequeño que el texto normal.</td>
+                <td>&lt;small&gt;Este texto es más pequeño&lt;/small&gt;</td>
+                <td>Se utiliza para mostrar información secundaria o en notas al pie.</td>
+            </tr>
+            <tr>
+                <td>81</td>
+                <td>&lt;big&gt;</td>
+                <td>Define texto más grande que el texto normal.</td>
+                <td>&lt;big&gt;Texto más grande&lt;/big&gt;</td>
+                <td>Este elemento aumenta el tamaño de la fuente del texto.</td>
+            </tr>
+            <tr>
+                <td>82</td>
+                <td>&lt;sub&gt;</td>
+                <td>Define texto en subíndice.</td>
+                <td>&lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;O&lt;/p&gt;</td>
+                <td>Comúnmente se usa para fórmulas químicas o matemáticas.</td>
+            </tr>
+            <tr>
+                <td>83</td>
+                <td>&lt;sup&gt;</td>
+                <td>Define texto en superíndice.</td>
+                <td>&lt;p&gt;x&lt;sup&gt;2&lt;/sup&gt;&lt;/p&gt;</td>
+                <td>Se utiliza comúnmente en notación matemática o en exponentes.</td>
+            </tr>
+
+            <tr>
+                <td>84</td>
+                <td>&lt;blockquote&gt;</td>
+                <td>Define una cita o fragmento de texto de otro autor o fuente.</td>
+                <td>&lt;blockquote&gt;Este es un ejemplo de cita.&lt;/blockquote&gt;</td>
+                <td>Se utiliza para resaltar citas de otras fuentes o autores, generalmente con un sangrado.</td>
+            </tr>
+            <tr>
+                <td>85</td>
+                <td>&lt;q&gt;</td>
+                <td>Define una cita en línea, generalmente con comillas alrededor del texto.</td>
+                <td>&lt;q&gt;Este es un ejemplo de cita en línea.&lt;/q&gt;</td>
+                <td>Se utiliza para mostrar citas breves dentro del flujo del texto.</td>
+            </tr>
+            <tr>
+                <td>86</td>
+                <td>&lt;cite&gt;</td>
+                <td>Define una referencia o fuente de una cita.</td>
+                <td>&lt;cite&gt;Shakespeare&lt;/cite&gt;</td>
+                <td>Se utiliza para mencionar el autor o la fuente de una cita, generalmente junto a &lt;blockquote&gt; o &lt;q&gt;.</td>
+            </tr>
+            <tr>
+                <td>87</td>
+                <td>&lt;dfn&gt;</td>
+                <td>Define un término que se está definiendo en el contexto del documento.</td>
+                <td>&lt;dfn&gt;HTML&lt;/dfn&gt; es un lenguaje de marcado.</td>
+                <td>El contenido dentro de &lt;dfn&gt; se usa para indicar un término que será definido.</td>
+            </tr>
+            <tr>
+                <td>88</td>
+                <td>&lt;abbr&gt;</td>
+                <td>Define una abreviatura o sigla.</td>
+                <td>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</td>
+                <td>El atributo "title" proporciona la expansión o el significado completo de la abreviatura cuando el cursor pasa sobre ella.</td>
+            </tr>
+            <tr>
+                <td>89</td>
+                <td>&lt;address&gt;</td>
+                <td>Define información de contacto, generalmente usada para mostrar direcciones o datos de contacto.</td>
+                <td>&lt;address&gt;Contacto: contact@example.com&lt;/address&gt;</td>
+                <td>Se usa principalmente para mostrar detalles de contacto de una persona u organización.</td>
+            </tr>
+            <tr>
+                <td>90</td>
+                <td>&lt;time&gt;</td>
+                <td>Define una fecha o una hora.</td>
+                <td>&lt;time datetime="2025-02-11"&gt;11 de febrero de 2025&lt;/time&gt;</td>
+                <td>El atributo "datetime" permite que los motores de búsqueda comprendan la fecha en formato estándar.</td>
+            </tr>
+            <tr>
+                <td>91</td>
+                <td>&lt;progress&gt;</td>
+                <td>Define un indicador de progreso, que muestra el progreso de una tarea en curso.</td>
+                <td>&lt;progress value="50" max="100"&gt;&lt;/progress&gt;</td>
+                <td>El atributo "value" define el progreso actual, mientras que "max" define el valor máximo.</td>
+            </tr>
+            <tr>
+                <td>92</td>
+                <td>&lt;meter&gt;</td>
+                <td>Define una medición dentro de un rango conocido, como la temperatura o la velocidad de descarga.</td>
+                <td>&lt;meter value="0.6" min="0" max="1"&gt;&lt;/meter&gt;</td>
+                <td>El atributo "value" define el valor actual, mientras que "min" y "max" definen el rango de valores posibles.</td>
+            </tr>
+            <tr>
+                <td>93</td>
+                <td>&lt;details&gt;</td>
+                <td>Define información adicional que el usuario puede mostrar u ocultar.</td>
+                <td>&lt;details&gt;&lt;summary&gt;Más información&lt;/summary&gt;Este es el contenido adicional.&lt;/details&gt;</td>
+                <td>El elemento &lt;summary&gt; se usa para proporcionar un encabezado para el contenido que puede ser ocultado o mostrado.</td>
+            </tr>
+            <tr>
+                <td>94</td>
+                <td>&lt;summary&gt;</td>
+                <td>Define un encabezado para el contenido en un &lt;details&gt;, el cual puede ser mostrado u oculto.</td>
+                <td>&lt;details&gt;&lt;summary&gt;Haz clic aquí&lt;/summary&gt;Este es el contenido oculto.&lt;/details&gt;</td>
+                <td>Se utiliza dentro de un &lt;details&gt; para proporcionar un título o resumen para el contenido adicional.</td>
+            </tr>
+            <tr>
+                <td>95</td>
+                <td>&lt;dialog&gt;</td>
+                <td>Define un cuadro de diálogo o ventana emergente, como un formulario o una alerta.</td>
+                <td>&lt;dialog open&gt;Este es un cuadro de diálogo.&lt;/dialog&gt;</td>
+                <td>El atributo "open" permite que el cuadro de diálogo se muestre automáticamente cuando se carga la página.</td>
+            </tr>
+            <tr>
+                <td>96</td>
+                <td>&lt;script&gt;</td>
+                <td>Define un bloque de código JavaScript o un archivo externo de JavaScript.</td>
+                <td>&lt;script&gt;alert("Hola Mundo");&lt;/script&gt;</td>
+                <td>El atributo "src" se puede usar para incluir un archivo externo de JavaScript.</td>
+            </tr>
+            <tr>
+                <td>97</td>
+                <td>&lt;noscript&gt;</td>
+                <td>Define contenido alternativo que se muestra si JavaScript está deshabilitado o no es compatible.</td>
+                <td>&lt;noscript&gt;JavaScript no está habilitado.&lt;/noscript&gt;</td>
+                <td>Se utiliza para proporcionar información o contenido alternativo para usuarios que no tienen habilitado JavaScript.</td>
+            </tr>
+            <tr>
+                <td>98</td>
+                <td>&lt;iframe&gt;</td>
+                <td>Define un marco en línea, utilizado para incrustar contenido de otro documento o página web.</td>
+                <td>&lt;iframe src="https://www.example.com"&gt;&lt;/iframe&gt;</td>
+                <td>El atributo "src" especifica la URL del contenido que se desea incrustar.</td>
+            </tr>
+            <tr>
+                <td>99</td>
+                <td>&lt;embed&gt;</td>
+                <td>Define un objeto embebido, como un archivo multimedia o una aplicación.</td>
+                <td>&lt;embed src="video.mp4" type="video/mp4"&gt;</td>
+                <td>El atributo "type" especifica el tipo de archivo que se está incrustando.</td>
+            </tr>
+            <tr>
+                <td>100</td>
+                <td>&lt;object&gt;</td>
+                <td>Define un objeto incrustado, como un archivo multimedia o un plugin.</td>
+                <td>&lt;object data="document.pdf"&gt;&lt;/object&gt;</td>
+                <td>El atributo "data" se utiliza para especificar la fuente del objeto a incrustar.</td>
+            </tr>
+            <tr>
+                <td>101</td>
+                <td>&lt;param&gt;</td>
+                <td>Define parámetros para un objeto embebido, como un plugin o un archivo multimedia.</td>
+                <td>&lt;object data="movie.swf"&gt;&lt;param name="autoplay" value="true"&gt;&lt;/object&gt;</td>
+                <td>Los parámetros ayudan a personalizar el comportamiento del objeto embebido.</td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>&lt;canvas&gt;</td>
+                <td>Define un área de dibujo donde se pueden crear gráficos dinámicos mediante JavaScript.</td>
+                <td>&lt;canvas id="myCanvas" width="500" height="500"&gt;&lt;/canvas&gt;</td>
+                <td>Se puede utilizar JavaScript para dibujar gráficos, imágenes y animaciones dentro de esta área.</td>
+            </tr>
+        
+
+    </tbody>
+</table>
+
+<footer>
+    &copy; 2026 Ebenezer Peña 
+</footer>
+
+</body>
+</html>
